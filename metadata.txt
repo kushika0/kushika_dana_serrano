@@ -1,0 +1,6 @@
+persona: Dana Serrano
+heart_domains: Health, Relationships
+task_type: health_and_wellness
+difficulty: multi_app_light
+modifiers: long_horizon
+safety_critical: N/A
